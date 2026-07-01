@@ -6,7 +6,7 @@ export const gymConfig = {
       text: 'FitZone Gym',
       alt: 'FitZone Gym logo placeholder',
     },
-    whatsappNumber: '917733995359',
+    whatsappNumber: '918209932354',
     supportEmail: 'support@fitzonegym.com',
     operatingHours: 'Mon-Sun: 5:30 AM - 10:30 PM',
     address: '42, Luxury Avenue, Downtown, Bengaluru, India',
