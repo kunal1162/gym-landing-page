@@ -96,7 +96,7 @@ export const gymConfig = {
       rating: 5,
     },
     {
-      name: 'Vikram S.',
+      name: 'Vikram K.',
       transformationNote: 'Built strength and endurance with a structured training plan.',
       rating: 5,
     },
