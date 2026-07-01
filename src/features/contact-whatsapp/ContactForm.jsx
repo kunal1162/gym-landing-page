@@ -11,6 +11,17 @@ const ContactForm = () => {
   const handleSubmit = (event) => {
     event.preventDefault();
 
+    if (!formData.name.trim()) {
+      alert('Please enter a valid name.');
+      return;
+    }
+
+    const phoneRegex = /^[6-9]\d{9}$/;
+    if (!phoneRegex.test(formData.phone)) {
+      alert('Please enter a valid 10-digit mobile number.');
+      return;
+    }
+
     const whatsappNumber = gymConfig.basicInfo.whatsappNumber;
     const encodedMessage = encodeURIComponent(
       `Hello ${gymConfig.basicInfo.name}, I am interested in joining. Here are my details:\nName: ${formData.name}\nPhone: ${formData.phone}\nGoal/Plan: ${formData.goal}`
